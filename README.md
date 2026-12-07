@@ -1,0 +1,23 @@
+# Hi, I'm Amir Stevenson 👋
+
+Computer Information Systems student at **Howard University** (BBA, May 2027) and founder of **[STVN Digital](https://stvndigital.com)**, a web design and AI automation studio.
+
+I like taking a manual process and building something that does it for you, then making sure the people using it actually like it.
+
+### What I've been building
+- **[nabme.org](https://nabme.org)**: led discovery, design and launch for the National Association of Black Male Educators. That includes a PayPal registration checkout, a job board approval workflow on Airtable, and a domain migration with zero email downtime.
+- **[stvndigital.com](https://stvndigital.com)**: my studio's site, deployed on Vercel.
+- **AI tools for small businesses**: as a Product Owner and AI Intern at Agile36, I helped prototype AI tools using MCP integrations and AI agent workflows.
+- **Perfect Pizza database**: an 11-table order and delivery system with SQL reporting, from my Systems Analysis and Design course.
+
+### Experience
+- Product Development Intern, **Punchbowl News** (2026)
+- Product Owner and AI Intern, **Agile36** (2025)
+- Financial Risk and Advisory Intern, **Deloitte** (2024)
+
+### Tools
+`Python` `JavaScript` `SQL (MySQL)` `Java` `C++` `GitHub` `Vercel` `Airtable` `Figma` `Claude` `ChatGPT`
+
+Certified AI Product Leader
+
+📫 [LinkedIn](https://www.linkedin.com/in/amir-stevenson) · [stvndigital.com](https://stvndigital.com)
