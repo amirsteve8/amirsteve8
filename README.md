@@ -6,9 +6,11 @@ I like taking a manual process and building something that does it for you, then
 
 ### What I've been building
 - **[nabme.org](https://nabme.org)**: led discovery, design and launch for the National Association of Black Male Educators. That includes a PayPal registration checkout, a job board approval workflow on Airtable, and a domain migration with zero email downtime.
-- **[stvndigital.com](https://stvndigital.com)**: my studio's site, deployed on Vercel.
+- **[stvndigital.com](https://stvndigital.com)**: my studio's site, deployed on Vercel ([code](https://github.com/amirsteve8/stvn-digital-site)).
 - **AI tools for small businesses**: as a Product Owner and AI Intern at Agile36, I helped prototype AI tools using MCP integrations and AI agent workflows.
-- **Perfect Pizza database**: an 11-table order and delivery system with SQL reporting, from my Systems Analysis and Design course.
+- **[RAG product assistant](https://github.com/amirsteve8/rag-product-assistant)**: a product Q&A assistant built with sentence-transformers and FAISS retrieval, answered by Gemini and GPT-4o, and compared against a fine-tuned gpt-3.5-turbo.
+- **[NVIDIA equity research](https://github.com/amirsteve8/nvidia-equity-research)**: five-year ratio analysis and scenario valuation, researched by two AI agents that cross-reviewed each other for 5 rounds against 10-K data.
+- **[Perfect Pizza database](https://github.com/amirsteve8/perfect-pizza-database)**: an 11-table order and delivery system with SQL reporting, from my Systems Analysis and Design course.
 
 ### Experience
 - Product Development Intern, **Punchbowl News** (2026)
